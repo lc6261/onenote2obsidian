@@ -1,0 +1,2 @@
+aspose-note>=23.1
+cabfile
